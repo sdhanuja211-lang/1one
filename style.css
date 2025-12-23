@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body {
+    width: 100vw;
+    /* height: 100vh; */
+    background: #3a3587;
+    background: linear-gradient(234deg, rgba(58, 53, 135, 1) 0%, rgba(84, 84, 176, 1) 47%, rgba(0, 212, 255, 1) 100%);
+    padding: 50px 50px 50px 50px;
+}
+
+.box1 {
+    width: 50%;
+    height: 600px;
+    background: #3a3587;
+    background: linear-gradient(234deg, rgba(58, 53, 135, 1) 0%, rgba(84, 84, 176, 1) 47%, rgba(0, 212, 255, 1) 100%);
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.box2 {
+    width: 50%;
+    height:600px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px 50px 50px 50px;
+    gap: 20px;
+
+
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    /* height: 100%; */
+}
+
+.child {
+    width: 450px;
+    /* height: 500px; */
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    padding: 30px;
+}
+
+.child1 {
+    width: 200px;
+    height: 200px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20PX;
+}
+
+.child1 svg {
+    width: 140px;
+    height: 140px;
+
+}
+
+.tag {
+    color: white;
+    padding: 20px;
+}
+
+.line {
+    height: 2px;
+    width: 100%;
+    border: none;
+    border-bottom: 3px solid violet;
+
+}
+.tags{
+    color: grey;
+    letter-spacing: 3px;
+    padding: 20px;
+
+}
+.symbol> svg{
+    fill: violet;
+    width: 20px;
+    height: 20px;
+}
+.symbol{
+    display: flex;
+    gap: 15px;
+}
+.heading{
+    color: white;
+    text-align: center;
+    /* padding: 70px 20px 20px 20px; */
+}
+span{
+    color: purple;
+}
+.subheading{
+    color: white;
+    text-align: center;
+    /* padding: 10px 20px 20px 20px; */
+}
+.click>button:first-child{
+    padding: 10px 10px 10px 10px;
+    background-color:violet;
+    color: white;
+    border-radius: 10px;
+    border: none;
+
+}
+.click>button:last-child{
+    padding: 10px 10px 10px 10px;
+    background-color:black;
+    color: white;
+    border-radius: 10px;
+    border: grey 2px solid;
+   
+    
+
+}
+.click{
+ display: flex;
+    gap: 10px;
+    /* flex-direction: column; */
+}
+.box2 > p{
+    color: white;
+    text-align: center;
+}
+@media screen  and (max-width:971px){
+    .container{
+        flex-direction: column;
+    }
+    
+}
+@media screen  and (max-width:770px){
+    .box1 ,.box2{
+        width: 70%;
+        height: fit-content;
+
+    }
+    .box2{
+        margin-top: 30px;
+    }
+    }
+@media screen  and (max-width:450px){
+   body{
+    padding: 20px;
+   }
+
+
+}
+@media screen  and (max-width:450px){
+    .child1{
+        width: 100px;
+        height: 100px;
+
+    }
+    
+
+}
+@media screen  and (max-width:380px){
+    .box2{
+        padding: 20px;
+    }
+}
+
+.kamal{
+    width: 100px;
+    height: 100px;
+    box-sizing: border-box;
+    background: red;
+    padding: 10px;
+    border: 5px solid brown;
+}
+
+    
